@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **本仓库已停止更新并公开存档 / This repository is archived and no longer maintained.**
+>
+> **RUI** 已全面迁移至新一代开源项目 **Home Mate**，外部设备接入已统一演进为 Apache-2.0 许可的 **Northbound v2 网关协议**。本仓库仅作历史归档保留，不再接收新功能或维护更新，请移步至以下新仓库：
+> - **Home Mate 核心大脑与控制台**：**[yes999zc/home-mate](https://github.com/yes999zc/home-mate)**
+> - **官方网关参考实现**：**[Linux](https://github.com/yes999zc/home-mate-gateway-linux)** · **[Android](https://github.com/yes999zc/home-mate-gateway-android)** · **[ESP32-S3](https://github.com/yes999zc/home-mate-gateway-esp32)**
+> - **官方网站与文档指引**：**[https://mymate.homes](https://mymate.homes)**
+>
+> *This repository is archived for historical reference only. Active development and device gateway protocols have moved to **[yes999zc/home-mate](https://github.com/yes999zc/home-mate)** and the official Home Mate gateway repositories. Visit **[https://mymate.homes](https://mymate.homes)** for the latest documentation and releases.*
+
 # rui-plugin-template
 
 Minimal, MIT-licensed starting point for a **RUI device plugin**: one manifest, one
